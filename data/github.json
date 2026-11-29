@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T11:41:28.361Z",
+  "fetchedAt": "2026-11-29T11:53:25.799Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -258,7 +258,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-11-27T12:13:00Z"
+        "pushedAt": "2026-11-28T11:41:30Z"
       },
       {
         "name": "herdr",
@@ -1391,58 +1391,19 @@
     }
   ],
   "contributions": {
-    "total": 4784,
+    "total": 4791,
     "commits": 1880,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
-    "restricted": 2842,
+    "restricted": 2849,
     "busiest": {
       "date": "2026-05-16",
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 2,
+    "currentStreak": 1,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-11-23",
-            "count": 8,
-            "level": 1
-          },
-          {
-            "date": "2025-11-24",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-11-25",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-11-26",
-            "count": 1,
-            "level": 1
-          },
-          {
-            "date": "2025-11-27",
-            "count": 2,
-            "level": 1
-          },
-          {
-            "date": "2025-11-28",
-            "count": 2,
-            "level": 1
-          },
-          {
-            "date": "2025-11-29",
-            "count": 9,
-            "level": 1
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -3468,6 +3429,15 @@
             "date": "2026-11-28",
             "count": 0,
             "level": 0
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-11-29",
+            "count": 7,
+            "level": 1
           }
         ]
       }
