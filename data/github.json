@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T13:33:52.622Z",
+  "fetchedAt": "2026-12-01T20:58:58.901Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -258,7 +258,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-11-29T11:53:27Z"
+        "pushedAt": "2026-11-30T13:33:54Z"
       },
       {
         "name": "herdr",
@@ -1402,7 +1402,7 @@
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 1,
+    "currentStreak": 0,
     "weeks": [
       {
         "days": [
@@ -3441,6 +3441,11 @@
           },
           {
             "date": "2026-11-30",
+            "count": 0,
+            "level": 0
+          },
+          {
+            "date": "2026-12-01",
             "count": 0,
             "level": 0
           }
