@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T18:06:07.863Z",
+  "fetchedAt": "2026-12-13T17:35:00.368Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -258,7 +258,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-11T19:28:33Z"
+        "pushedAt": "2026-12-12T18:06:09Z"
       },
       {
         "name": "herdr",
@@ -313,7 +313,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-08-07T16:00:08Z",
-        "pushedAt": "2026-12-12T17:09:54Z"
+        "pushedAt": "2026-12-13T16:45:36Z"
       },
       {
         "name": "better-trigger",
@@ -1345,7 +1345,7 @@
       "name": "JavaScript",
       "color": "#f1e05a",
       "bytes": 70173972,
-      "share": 46.8
+      "share": 46.7
     },
     {
       "name": "TypeScript",
@@ -1391,8 +1391,8 @@
     }
   ],
   "contributions": {
-    "total": 4730,
-    "commits": 1884,
+    "total": 4740,
+    "commits": 1894,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
@@ -1402,47 +1402,8 @@
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 1,
+    "currentStreak": 2,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-07",
-            "count": 33,
-            "level": 2
-          },
-          {
-            "date": "2025-12-08",
-            "count": 9,
-            "level": 1
-          },
-          {
-            "date": "2025-12-09",
-            "count": 2,
-            "level": 1
-          },
-          {
-            "date": "2025-12-10",
-            "count": 19,
-            "level": 1
-          },
-          {
-            "date": "2025-12-11",
-            "count": 6,
-            "level": 1
-          },
-          {
-            "date": "2025-12-12",
-            "count": 2,
-            "level": 1
-          },
-          {
-            "date": "2025-12-13",
-            "count": 1,
-            "level": 1
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -3466,7 +3427,16 @@
           },
           {
             "date": "2026-12-12",
-            "count": 3,
+            "count": 4,
+            "level": 1
+          }
+        ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-13",
+            "count": 9,
             "level": 1
           }
         ]
