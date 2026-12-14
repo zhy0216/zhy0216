@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T17:35:00.368Z",
+  "fetchedAt": "2026-12-14T19:07:34.519Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -9,14 +9,14 @@
     "gists": 0
   },
   "repos": {
-    "total": 120,
+    "total": 121,
     "original": 77,
-    "forks": 43,
+    "forks": 44,
     "archived": 1,
     "stars": 254,
     "firstYear": 2013,
     "lastYear": 2026,
-    "languageCount": 14,
+    "languageCount": 15,
     "list": [
       {
         "name": "OhMyPocket",
@@ -162,6 +162,17 @@
         "pushedAt": "2013-12-20T05:13:06Z"
       },
       {
+        "name": "2dog",
+        "description": "2dog is Godot in .NET 🦴",
+        "stars": 0,
+        "forks": 0,
+        "language": "C#",
+        "isFork": true,
+        "isArchived": false,
+        "createdAt": "2026-12-14T09:51:42Z",
+        "pushedAt": "2026-12-13T23:55:56Z"
+      },
+      {
         "name": "pic-cli",
         "description": null,
         "stars": 0,
@@ -258,7 +269,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-12T18:06:09Z"
+        "pushedAt": "2026-12-13T17:35:01Z"
       },
       {
         "name": "herdr",
@@ -313,7 +324,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-08-07T16:00:08Z",
-        "pushedAt": "2026-12-13T16:45:36Z"
+        "pushedAt": "2026-12-14T16:13:10Z"
       },
       {
         "name": "better-trigger",
@@ -1344,20 +1355,20 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 70173972,
-      "share": 46.7
+      "bytes": 70264895,
+      "share": 46.6
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 33783744,
-      "share": 22.5
+      "share": 22.4
     },
     {
       "name": "Go",
       "color": "#00ADD8",
       "bytes": 21443039,
-      "share": 14.3
+      "share": 14.2
     },
     {
       "name": "Rust",
@@ -1368,7 +1379,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 5677684,
+      "bytes": 5708594,
       "share": 3.8
     },
     {
@@ -1381,7 +1392,7 @@
       "name": "C",
       "color": "#555555",
       "bytes": 2934074,
-      "share": 2
+      "share": 1.9
     },
     {
       "name": "Swift",
@@ -1391,18 +1402,18 @@
     }
   ],
   "contributions": {
-    "total": 4740,
-    "commits": 1894,
+    "total": 4686,
+    "commits": 1911,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
-    "restricted": 2785,
+    "restricted": 2714,
     "busiest": {
       "date": "2026-05-16",
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 2,
+    "currentStreak": 3,
     "weeks": [
       {
         "days": [
@@ -3437,6 +3448,11 @@
           {
             "date": "2026-12-13",
             "count": 9,
+            "level": 1
+          },
+          {
+            "date": "2026-12-14",
+            "count": 18,
             "level": 1
           }
         ]
