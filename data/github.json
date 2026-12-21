@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T09:18:40.428Z",
+  "fetchedAt": "2026-12-21T10:29:34.921Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -269,7 +269,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-19T09:09:16Z"
+        "pushedAt": "2026-12-20T09:18:41Z"
       },
       {
         "name": "herdr",
@@ -324,7 +324,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-08-07T16:00:08Z",
-        "pushedAt": "2026-12-20T04:02:57Z"
+        "pushedAt": "2026-12-21T08:07:19Z"
       },
       {
         "name": "better-trigger",
@@ -1355,7 +1355,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 70337453,
+      "bytes": 70341250,
       "share": 46.5
     },
     {
@@ -1379,7 +1379,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 5710354,
+      "bytes": 5710366,
       "share": 3.8
     },
     {
@@ -1402,18 +1402,18 @@
     }
   ],
   "contributions": {
-    "total": 4754,
-    "commits": 1979,
+    "total": 4727,
+    "commits": 1997,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
-    "restricted": 2714,
+    "restricted": 2669,
     "busiest": {
       "date": "2026-05-16",
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 8,
+    "currentStreak": 10,
     "weeks": [
       {
         "days": [
@@ -3447,8 +3447,13 @@
         "days": [
           {
             "date": "2026-12-20",
-            "count": 0,
-            "level": 0
+            "count": 9,
+            "level": 1
+          },
+          {
+            "date": "2026-12-21",
+            "count": 9,
+            "level": 1
           }
         ]
       }
