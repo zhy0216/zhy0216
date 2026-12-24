@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T09:55:14.020Z",
+  "fetchedAt": "2026-12-24T10:16:55.074Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -269,7 +269,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-22T10:08:13Z"
+        "pushedAt": "2026-12-23T09:55:15Z"
       },
       {
         "name": "herdr",
@@ -324,7 +324,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-08-07T16:00:08Z",
-        "pushedAt": "2026-12-22T12:30:35Z"
+        "pushedAt": "2026-12-24T09:01:49Z"
       },
       {
         "name": "better-trigger",
@@ -1355,7 +1355,7 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 70345249,
+      "bytes": 70400955,
       "share": 46.5
     },
     {
@@ -1368,18 +1368,18 @@
       "name": "Go",
       "color": "#00ADD8",
       "bytes": 21443039,
-      "share": 14.2
+      "share": 14.1
     },
     {
       "name": "Rust",
       "color": "#dea584",
       "bytes": 6585458,
-      "share": 4.4
+      "share": 4.3
     },
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 5710372,
+      "bytes": 5716672,
       "share": 3.8
     },
     {
@@ -1402,8 +1402,8 @@
     }
   ],
   "contributions": {
-    "total": 4741,
-    "commits": 2011,
+    "total": 4751,
+    "commits": 2021,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
@@ -1413,7 +1413,7 @@
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 11,
+    "currentStreak": 13,
     "weeks": [
       {
         "days": [
@@ -3457,13 +3457,18 @@
           },
           {
             "date": "2026-12-22",
-            "count": 7,
+            "count": 8,
             "level": 1
           },
           {
             "date": "2026-12-23",
-            "count": 0,
-            "level": 0
+            "count": 2,
+            "level": 1
+          },
+          {
+            "date": "2026-12-24",
+            "count": 7,
+            "level": 1
           }
         ]
       }
