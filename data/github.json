@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T10:26:31.156Z",
+  "fetchedAt": "2026-12-26T09:53:42.229Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -269,7 +269,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-24T10:16:56Z"
+        "pushedAt": "2026-12-25T10:26:32Z"
       },
       {
         "name": "herdr",
@@ -324,7 +324,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-08-07T16:00:08Z",
-        "pushedAt": "2026-12-24T12:26:40Z"
+        "pushedAt": "2026-12-26T03:59:19Z"
       },
       {
         "name": "better-trigger",
@@ -1355,14 +1355,14 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 70400955,
-      "share": 46.5
+      "bytes": 70411546,
+      "share": 46.4
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
       "bytes": 33783744,
-      "share": 22.3
+      "share": 22.2
     },
     {
       "name": "Go",
@@ -1379,7 +1379,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 5716672,
+      "bytes": 5719301,
       "share": 3.8
     },
     {
@@ -1402,8 +1402,8 @@
     }
   ],
   "contributions": {
-    "total": 4752,
-    "commits": 2022,
+    "total": 4786,
+    "commits": 2056,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
@@ -1413,7 +1413,7 @@
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 13,
+    "currentStreak": 15,
     "weeks": [
       {
         "days": [
@@ -3467,13 +3467,18 @@
           },
           {
             "date": "2026-12-24",
-            "count": 8,
+            "count": 10,
             "level": 1
           },
           {
             "date": "2026-12-25",
-            "count": 0,
-            "level": 0
+            "count": 28,
+            "level": 2
+          },
+          {
+            "date": "2026-12-26",
+            "count": 4,
+            "level": 1
           }
         ]
       }
@@ -3526,26 +3531,18 @@
   "posts": [
     {
       "slug": "css-z-index-is-a-tree",
-      "title": "CSS z-index Is a Tree, Not a Number",
-      "date": "2026-08-25",
-      "excerpt": "Why an enormous z-index can still lose, and how stacking contexts actually decide what appears on top.",
-      "tags": [
-        "CSS",
-        "LAYOUT",
-        "BROWSER RENDERING"
-      ],
+      "title": "css-z-index-is-a-tree",
+      "date": "",
+      "excerpt": "",
+      "tags": [],
       "url": "https://zhy0216.github.io/blog/?post=css-z-index-is-a-tree"
     },
     {
       "slug": "postgresql-speculative-insertion",
-      "title": "PostgreSQL Speculative Insertion",
-      "date": "2026-08-24",
-      "excerpt": "The small, reversible write that makes INSERT ... ON CONFLICT safe under concurrency.",
-      "tags": [
-        "POSTGRESQL",
-        "CONCURRENCY",
-        "DATABASES"
-      ],
+      "title": "postgresql-speculative-insertion",
+      "date": "",
+      "excerpt": "",
+      "tags": [],
       "url": "https://zhy0216.github.io/blog/?post=postgresql-speculative-insertion"
     }
   ]
