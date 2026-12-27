@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T09:53:42.229Z",
+  "fetchedAt": "2026-12-27T10:13:43.298Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -269,7 +269,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-25T10:26:32Z"
+        "pushedAt": "2026-12-26T09:53:43Z"
       },
       {
         "name": "herdr",
@@ -1415,45 +1415,6 @@
     "longestStreak": 61,
     "currentStreak": 15,
     "weeks": [
-      {
-        "days": [
-          {
-            "date": "2025-12-21",
-            "count": 5,
-            "level": 1
-          },
-          {
-            "date": "2025-12-22",
-            "count": 1,
-            "level": 1
-          },
-          {
-            "date": "2025-12-23",
-            "count": 6,
-            "level": 1
-          },
-          {
-            "date": "2025-12-24",
-            "count": 25,
-            "level": 1
-          },
-          {
-            "date": "2025-12-25",
-            "count": 3,
-            "level": 1
-          },
-          {
-            "date": "2025-12-26",
-            "count": 0,
-            "level": 0
-          },
-          {
-            "date": "2025-12-27",
-            "count": 46,
-            "level": 2
-          }
-        ]
-      },
       {
         "days": [
           {
@@ -3481,6 +3442,15 @@
             "level": 1
           }
         ]
+      },
+      {
+        "days": [
+          {
+            "date": "2026-12-27",
+            "count": 0,
+            "level": 0
+          }
+        ]
       }
     ]
   },
@@ -3531,18 +3501,26 @@
   "posts": [
     {
       "slug": "css-z-index-is-a-tree",
-      "title": "css-z-index-is-a-tree",
-      "date": "",
-      "excerpt": "",
-      "tags": [],
+      "title": "CSS z-index Is a Tree, Not a Number",
+      "date": "2026-08-25",
+      "excerpt": "Why an enormous z-index can still lose, and how stacking contexts actually decide what appears on top.",
+      "tags": [
+        "CSS",
+        "LAYOUT",
+        "BROWSER RENDERING"
+      ],
       "url": "https://zhy0216.github.io/blog/?post=css-z-index-is-a-tree"
     },
     {
       "slug": "postgresql-speculative-insertion",
-      "title": "postgresql-speculative-insertion",
-      "date": "",
-      "excerpt": "",
-      "tags": [],
+      "title": "PostgreSQL Speculative Insertion",
+      "date": "2026-08-24",
+      "excerpt": "The small, reversible write that makes INSERT ... ON CONFLICT safe under concurrency.",
+      "tags": [
+        "POSTGRESQL",
+        "CONCURRENCY",
+        "DATABASES"
+      ],
       "url": "https://zhy0216.github.io/blog/?post=postgresql-speculative-insertion"
     }
   ]
