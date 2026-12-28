@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T10:13:43.298Z",
+  "fetchedAt": "2026-12-28T11:23:53.097Z",
   "user": {
     "login": "zhy0216",
     "name": "Yang Zhang",
@@ -9,9 +9,9 @@
     "gists": 0
   },
   "repos": {
-    "total": 121,
+    "total": 122,
     "original": 77,
-    "forks": 44,
+    "forks": 45,
     "archived": 1,
     "stars": 254,
     "firstYear": 2013,
@@ -162,6 +162,17 @@
         "pushedAt": "2013-12-20T05:13:06Z"
       },
       {
+        "name": "blood",
+        "description": "A stupidly fast language for building anything.",
+        "stars": 0,
+        "forks": 0,
+        "language": "C",
+        "isFork": true,
+        "isArchived": false,
+        "createdAt": "2026-12-28T07:52:45Z",
+        "pushedAt": "2026-12-28T07:48:29Z"
+      },
+      {
         "name": "2dog",
         "description": "2dog is Godot in .NET 🦴",
         "stars": 0,
@@ -269,7 +280,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-09-02T12:38:37Z",
-        "pushedAt": "2026-12-26T09:53:43Z"
+        "pushedAt": "2026-12-27T10:13:45Z"
       },
       {
         "name": "herdr",
@@ -324,7 +335,7 @@
         "isFork": false,
         "isArchived": false,
         "createdAt": "2026-08-07T16:00:08Z",
-        "pushedAt": "2026-12-26T03:59:19Z"
+        "pushedAt": "2026-12-28T08:25:28Z"
       },
       {
         "name": "better-trigger",
@@ -1355,8 +1366,8 @@
     {
       "name": "JavaScript",
       "color": "#f1e05a",
-      "bytes": 70411546,
-      "share": 46.4
+      "bytes": 70436232,
+      "share": 46.3
     },
     {
       "name": "TypeScript",
@@ -1379,7 +1390,7 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 5719301,
+      "bytes": 5721109,
       "share": 3.8
     },
     {
@@ -1402,18 +1413,18 @@
     }
   ],
   "contributions": {
-    "total": 4786,
-    "commits": 2056,
+    "total": 4709,
+    "commits": 2055,
     "prs": 13,
     "issues": 1,
     "reviews": 0,
-    "restricted": 2669,
+    "restricted": 2593,
     "busiest": {
       "date": "2026-05-16",
       "count": 195
     },
     "longestStreak": 61,
-    "currentStreak": 15,
+    "currentStreak": 17,
     "weeks": [
       {
         "days": [
@@ -3438,7 +3449,7 @@
           },
           {
             "date": "2026-12-26",
-            "count": 4,
+            "count": 6,
             "level": 1
           }
         ]
@@ -3447,8 +3458,13 @@
         "days": [
           {
             "date": "2026-12-27",
-            "count": 0,
-            "level": 0
+            "count": 2,
+            "level": 1
+          },
+          {
+            "date": "2026-12-28",
+            "count": 5,
+            "level": 1
           }
         ]
       }
