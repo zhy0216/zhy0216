@@ -41,6 +41,6 @@ bun run build    # src/ → assets/{light,dark}/*.svg + this README
 bun run preview  # preview/light.html + preview/dark.html, as GitHub renders them
 ```
 
-A GitHub Action re-runs the pipeline every day so the calendar, the counters and the notes stay current. Snapshot: 2027-01-01.
+A GitHub Action re-runs the pipeline every day so the calendar, the counters and the notes stay current. Snapshot: 2027-01-02.
 
 </details>
